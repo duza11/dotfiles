@@ -5,10 +5,6 @@
     # Specify the source of Home Manager and Nixpkgs.
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";
-    herdr = {
-      url = "github:herdrdev/herdr/v0.9.5";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     riot-v3-language-server.url = "github:duza11/riot-v3-language-server";
     vim-overlay.url = "github:kawarimidoll/vim-overlay";
     home-manager = {

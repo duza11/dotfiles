@@ -23,7 +23,7 @@ in
       ghq
       git
       gopls
-      inputs.herdr.packages.${pkgs.stdenv.hostPlatform.system}.default
+      herdr
       lazygit
       lua-language-server
       meteor-git
